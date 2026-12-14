@@ -1,0 +1,66 @@
+AI
+
+ 1. Narrow
+2. Generative
+3. Agentic Ai
+
+python:
+Variables
+operators
+
+
+
+Collections
+condition statements
+if
+if-else
+if-else-if
+
+
+iteratives
+for
+while
+
+
+functions
+code reuse
+
+oops
+file handling
+
+====================================================================
+Rest full API:
+url:
+HTTP Method
+POST, GET , PUT, PATCH, DELETE
+
+Insert  --> POST
+Update  --> PUT & PATCH
+ENTIRE RECORDS:
+id   name   mobile email
+1    rakesh  888    raki@gmail.com
+
+Delete --> DELETE
+Fetch/ Read --> GET
+
+
+Status
+Request
+Response
+
+step1: Create Python project
+File --> New Project --> project Name --> Select python version --> Create
+step2: Add libraries or packages
+
+open terminal(ALt+F12)
+pip install packagename packagename,....
+Ex:
+pip install fastapi uvicorn
+step3: inside the main.py file write Fast API code
+   1. Create object of FastAPI  class
+      objectName=ClassName()
+   def function_name():
+      logic/code
+      return "value"
+step4: run application
+    uvicorn main:app --reload
